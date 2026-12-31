@@ -1,0 +1,24 @@
+{
+  "name": "discord-token-auto-joiner-bot",
+  "version": "1.0.0",
+  "description": "Discord Token Auto Joiner Bot",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js",
+    "build:run": "npm run build && npm run start"
+  },
+  "keywords": [],
+  "author": "ferrymehdi",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "discord.js-selfbot-v13": "^3.5.1",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.2"
+  }
+}
